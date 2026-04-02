@@ -1,0 +1,22 @@
+.FooterCont {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: #f8f9fa;
+  border-top: 1px solid #e1e1e1;
+  color: #666;
+  gap: 10px;
+}
+
+.FooterLinks {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.FooterText {
+  font-size: 0.9rem;
+}

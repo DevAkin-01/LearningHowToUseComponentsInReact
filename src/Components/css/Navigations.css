@@ -1,0 +1,33 @@
+.NavCont {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 5%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #eee;
+  font-family: sans-serif;
+  margin-bottom: 10px;
+}
+
+.Logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+  color: #646cff;
+}
+
+.NavList {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+}
+
+.NavLinks li {
+  cursor: pointer;
+  color: #333;
+  transition: color 0.2s;
+}
+
+
+.NavRight {
+  font-weight: 500;
+}
