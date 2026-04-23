@@ -1,12 +1,9 @@
-import React from 'react'
-
+// import "./css/Btn.css"
 const Btn = (props) => {
-    const {text,className,style,icon} = props
+    const {text,className,style,icon, onClick} = props
   return (
-    <button style={style} className={`btn, ${className} `}>{text}{icon}</button>
+    <button onClick={onClick} style={style} className={className}>{text}{icon}</button>
   )
 }
-
-
 
 export default Btn

@@ -1,0 +1,10 @@
+.errCont{
+    display: flex;
+    width: 100%;
+    height: 100vh;
+    text-align: center;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}

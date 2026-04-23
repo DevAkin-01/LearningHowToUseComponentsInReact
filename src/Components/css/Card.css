@@ -1,28 +1,114 @@
-.CardCont {
-  width: 300px;
-  padding: 10vh;
-  border-radius: 12px;
-  background-color: #ffffff;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  border: 1px solid #e1e1e1;
-  transition: transform 0.2s, box-shadow 0.2s;
-  margin: 10px;
+
+.all_Btns{
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  height: 10%;
+  padding-top: 10px;
+ 
+
+  && button{
+    background-color: #2e2e2e;
+    color: #ffffff;
+    padding: 10px 20px; 
+    border-radius: 100px;   
+    font-size: 14px;
+    font-weight: 600;   
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;     
+    transition: 0.2s;
+  }
 }
 
-.CardCont:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15);
+.CardsHolder {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    min-height: max-content;
+    gap: 20px;
+    display: flex;
+    justify-content: space-between;
 }
 
-.CardTitle {
-  font-size: 1.4rem;
-  color: #333;
-  margin-bottom: 12px;
-  font-family: sans-serif;
+.cards {
+    width: 30%;
+    height: 600px; 
+    text-align: center;
+    background-color: white;
+    color: black;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    overflow: hidden;
 }
 
-.CardP {
-  font-size: 1rem;
-  color: #666;
-  font-family: sans-serif;
+.cards img {
+    width: 100%;
+    height: 55%;
+    object-fit: cover;
+}
+
+.cards h3 {
+    color: red;
+}
+
+.cards p {
+    flex-grow: 1;
+    overflow-y: auto;
+}
+
+.cards button {
+    width: 100%;
+    padding: 10px;
+    cursor: pointer;
+    color: white;
+    background: #000;
+    border-radius: 10px;
+    border: none;
+  
+
+}
+.cards button :hover{
+  background-color: pink;
+  transform: scale(1.02);
+}
+.Loading {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: red;
+  /* background: #000; */
+  height: 80vh;
+} 
+
+
+@media (max-width: 1024px) {
+    .all_Btns {
+        gap: 10px;
+    }
+
+    .all_Btns button {
+        padding: 8px 15px;
+        font-size: 12px;
+    }
+
+    .cards {
+        width: 100%;
+        height: auto;
+    }
+
+    .cards img {
+        height: 250px;
+    }
+
+    .Loading {
+        height: 50vh;
+    }
 }

@@ -1,0 +1,193 @@
+.Dcont{
+    display: flex;
+    justify-content: space-between;
+    width:100%;
+    height:90vh;
+    /* background: red; */
+    /* padding-top: 50px; */
+}
+.FirstDcont{
+    width: 50%;
+    height: 100%;
+    background: green;
+    display: flex;
+    flex-direction: column;
+}
+.SecondDcont{
+    width: 50%;
+    height: 100%;
+    
+    background:whitesmoke
+}
+.DfirstSec{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 30%;
+    background: green;
+}
+.DfirstSec2{
+    /* background: #000; */
+    display: flex;
+    width: 100%;
+    gap: 10px;
+    height: 70%;
+    justify-content: center;
+    align-items: center;
+    justify-content: center;
+}
+.Dimg{
+    width: 60%;
+    height: 80%;
+}
+.cu{
+    width: 10%;
+    height: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: white;
+    border-radius: 5rem;
+}
+.SecondDcont1{
+   width: 100%; 
+   display: flex;
+   flex-direction: column;
+   gap: 5px;
+   border-bottom: 2px solid grey;
+   padding: 20px;
+   height: 29%;
+   /* background: red; */
+}
+.right {
+  width: 50%;
+  height: 100%;
+  background-color: white;
+}
+.RightMiddle {
+  width: 100%;
+  height: 60%;
+  /* background-color: pink; */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 20px;
+   border-bottom: 2px solid grey;
+}
+#color-select {
+  width: 95%;
+  height: 15%;
+  padding: 10px;
+  /* padding-right: 40px; */
+  border-radius: 10px;
+  border: none;
+  background-color: rgb(179, 177, 177);
+}
+.quantity{
+  display: flex;
+  gap: 15px;
+  height: 10%;
+  /* background: #000; */
+
+
+  #quantity-select{
+    width: 120px;
+    height: 40px;
+    border-radius: 10px;
+    padding: 5px;
+    border: none;
+    background-color: rgb(179, 177, 177);
+    
+  }
+
+  .button{
+    width: 550px;
+    height: 40px;
+    border-radius: 10px;
+    background-color: green;
+    color: white;
+    border: none;
+    cursor: pointer;
+  }
+}
+.RightBottom {
+  width: 100%;
+  height: 40px;
+  padding: 20px;
+
+
+  ul {
+    display: flex;
+    gap: 20px;
+
+    li {
+      list-style: none;
+    }
+  }
+}
+@media (max-width: 768px) {
+    .Dcont {
+        flex-direction: column;
+        height: 30vh;
+        /* padding-top: 20px; */
+    }
+
+    .FirstDcont, 
+    .SecondDcont {
+        width: 100%;
+        height: auto;
+    }
+
+    .DfirstSec {
+        height: 200px;
+    }
+
+    .DfirstSec2 {
+        height: 300px;
+        padding: 10px;
+    }
+
+    .Dimg {
+        width: 80%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    .cu {
+        width: 40px;
+        height: 40px;
+    }
+
+    .SecondDcont1, 
+    .RightMiddle {
+        height: auto;
+        padding: 15px;
+    }
+
+    #color-select {
+        width: 100%;
+    }
+
+    .quantity {
+        flex-direction: column;
+        height: auto;
+        width: 100%;
+    }
+
+    .quantity #quantity-select {
+        width: 100%;
+    }
+
+    .quantity .button {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .RightBottom ul {
+        flex-wrap: wrap;
+        padding-left: 0;
+        justify-content: center;
+    }
+}
